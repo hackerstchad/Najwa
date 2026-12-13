@@ -1,6 +1,7 @@
 #                                                                Najwa
 
-<img width="1248" height="832" alt="OIG2 rP6PyMdx__FjlGf" src="https://github.com/user-attachments/assets/fd126188-4547-4f92-80d8-185ca4060b59" />
+<img width="1248" height="832" alt="OIG1 (1)" src="https://github.com/user-attachments/assets/8d6637aa-8247-4853-9129-44e3200afb54" />
+
 
 
 
