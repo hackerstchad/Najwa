@@ -1,4 +1,3 @@
-#                                                                Najwa
 
 <img width="1248" height="832" alt="OIG1 (1)" src="https://github.com/user-attachments/assets/8d6637aa-8247-4853-9129-44e3200afb54" />
 
